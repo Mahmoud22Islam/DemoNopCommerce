@@ -1,0 +1,1 @@
+{"uuid":"cb181c89-a3f3-4c55-b99f-f27d41ad1721","name":"TC01_RegisterTest.tearDown","children":["3ad7ee14-a993-4c0c-946b-7a0aecbaadee"],"description":"","befores":[],"afters":[{"name":"tearDown","status":"passed","stage":"finished","description":"","steps":[],"attachments":[],"parameters":[],"start":1754198223238,"stop":1754198223465}],"start":1754198223238,"stop":1754198223465}

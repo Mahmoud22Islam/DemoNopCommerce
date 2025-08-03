@@ -1,0 +1,7 @@
+{"firstName" : "admin",
+  "lastName" : "admin",
+"password":  "Mood@789",
+"confirm_password":  "Mood@789",
+  "email": "mahmoud@test.com",
+  "company_name": "Shift"
+}
